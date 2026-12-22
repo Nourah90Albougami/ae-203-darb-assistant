@@ -1,0 +1,2 @@
+{"time": "2026-12-22T17:08:25.056954+00:00", "provider": "Groq", "model": "openai/gpt-oss-20b", "k": 2, "answer_correctness": 0.6, "behavior_accuracy": 0.6, "required_citation_match": 0.4, "overall_pass_rate": 0.6, "evaluation_errors": 0}
+{"time": "2026-12-22T17:08:25.058003+00:00", "provider": "Groq", "model": "openai/gpt-oss-20b", "k": 4, "answer_correctness": 0.7, "behavior_accuracy": 0.7, "required_citation_match": 0.6, "overall_pass_rate": 0.7, "evaluation_errors": 0}
