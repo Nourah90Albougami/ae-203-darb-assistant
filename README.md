@@ -1,5 +1,3 @@
-# ae-203-darb-assistant
-Bilingual (Arabic/English) Darb Transit AI assistant for fares, RAG policies, trip status, Python-verified refund eligibility, and confirmation-gated tickets (AE-203 capstone).
 # Darb Fares and Refunds Assistant (AE-203)
 
 ## Project Overview
