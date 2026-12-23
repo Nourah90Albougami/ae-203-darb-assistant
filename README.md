@@ -50,5 +50,5 @@ Rider Question → Safety Check (`mask_pii` & `instruction_like`) → Policy RAG
 - Future improvements: persistent database storage for tickets, multi-turn conversation memory, expanded bilingual golden dataset, and automated offline tests.
 
 ## Acknowledgment
-This project was developed as part of the Developing Generative AI Solutions (AE-203) training program at SDAIA Academy.
+This project was developed as part of the Developing Generative AI Solutions (AE-203) training program at SDAIA Academy. https://github.com/SDAIAAcademy
 
